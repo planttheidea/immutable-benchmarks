@@ -14,7 +14,7 @@
   "license": "MIT",
   "dependencies": {
     "crio": "^2.1.2",
-    "immutable": "^3.8.1",
+    "immutable": "^5.1.5",
     "mori": "^0.3.2",
     "seamless-immutable": "^6.1.0"
   }
